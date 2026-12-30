@@ -1,6 +1,6 @@
 # Hi, I'm Mohammad Sameer Khan
 
-I'm a co-founder of MasnuAI, an AI agency. We build automations for businesses, and SaaS products that make their day-to-day work easier. One of them is a procurement assistant that works over email.
+I build automations and software tools for businesses with two partners. One of them is a procurement assistant that works over email.
 
 I also evaluate AI model outputs and write scoring rubrics as an AI Evaluation & Research Specialist at Handshake, and I work as a Generalist Expert at Mercor.
 
