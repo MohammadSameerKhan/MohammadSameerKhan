@@ -1,19 +1,19 @@
 # Hi, I'm Mohammad Sameer Khan
 
-I build automations and software tools for businesses with two partners. One of them is a procurement assistant that works over email.
+I have a B.S. in Computer Science from St. Cloud State University (May 2026). I evaluate AI model outputs at Mercor, and I build automations with n8n and LLM APIs.
 
-I also evaluate AI model outputs and write scoring rubrics as an AI Evaluation & Research Specialist at Handshake, and I work as a Generalist Expert at Mercor.
+## Projects
+- [GhostByte](https://github.com/MohammadSameerKhan/ghostbyte-shorts-pipeline): writes, renders and uploads YouTube Shorts on a schedule (n8n, Gemini). Not running at the moment, but the Shorts it posted are [on the channel](https://www.youtube.com/@GhostByte-c5q/shorts).
+- Procurement assistant: works over email. I'm building it with two partners, and the code is private.
+- [AI-Khan-Bot](https://github.com/MohammadSameerKhan/AI-Khan-Bot): turns TradingView signals into Binance.US orders (n8n). Not running at the moment.
 
-## Earlier work
+## Experience
+- Generalist Expert, Mercor (Aug 2026 to now)
+- AI Evaluation & Research Specialist, Handshake (Nov 2025 to May 2026)
+- Software Developer Intern, MaxwellStamp (Feb to May 2025): classification models and Flask APIs in Docker
 
-As a software developer intern I built machine learning classification models and Flask APIs, and ran services in Docker. On my own I built [GhostByte](https://github.com/MohammadSameerKhan/ghostbyte-shorts-pipeline), an n8n pipeline that makes and uploads YouTube Shorts on a schedule.
-
-For coursework I recently built a German credit risk classifier with Keras.
-
-## Education
-
-B.S. in Computer Science, St. Cloud State University
+## Tools
+Python, C++, JavaScript, Flask, TensorFlow, n8n, Docker
 
 ## Contact
-
 [LinkedIn](https://www.linkedin.com/in/mohammad-khan8)
