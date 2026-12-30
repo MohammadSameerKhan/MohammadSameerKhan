@@ -1,28 +1,19 @@
-# Hi, I'm Mohammad Sameer Khan 👋
+# Hi, I'm Mohammad Sameer Khan
 
-🔍 AI Evaluation & Research Specialist turning messy model outputs into structured, reliable insight — with a foundation in applied ML, Flask, and Docker.
+I'm a co-founder of MasnuAI, an AI agency. We build automations for businesses, and SaaS products that make their day-to-day work easier. One of them is a procurement assistant that works over email.
 
-## 🔭 What I'm working on
-- Co-founder of MasnuAI, an early-stage startup building AI chatbots and agents, websites and IT support for clients, plus an email-based procurement assistant
-- Evaluating AI model outputs and building structured quality rubrics as an **AI Evaluation & Research Specialist at Handshake**
-- Working as a **Generalist Expert at Mercor**
-- Exploring applied ML through coursework projects — most recently a **German Credit Risk classifier** built with Keras deep MLPs (hyperparameter tuning, model reporting)
+I also evaluate AI model outputs and write scoring rubrics as an AI Evaluation & Research Specialist at Handshake, and I work as a Generalist Expert at Mercor.
 
-## 🛠️ Past Work
-- Software Developer Intern — built ML classification models, Flask APIs, and containerized services with Docker
-- Automated an end-to-end content pipeline integrating **ElevenLabs TTS** and **YouTube upload via FFmpeg** using n8n
+## Earlier work
 
-## 🎓 Background
-- B.S. Computer Science, St. Cloud State University
-- Coursework in AI/Neural Networks and Design & Analysis of Algorithms
+As a software developer intern I built machine learning classification models and Flask APIs, and ran services in Docker. On my own I built [GhostByte](https://github.com/MohammadSameerKhan/ghostbyte-shorts-pipeline), an n8n pipeline that makes and uploads YouTube Shorts on a schedule.
 
-## 🌱 Currently interested in
-- AI evaluation methodology and quality rubrics
-- Practical ML deployment (Flask, Docker)
-- Workflow automation
+For coursework I recently built a German credit risk classifier with Keras.
 
-## 📫 Connect with me
-- LinkedIn: [linkedin.com/in/mohammad-khan8](https://www.linkedin.com/in/mohammad-khan8)
+## Education
 
----
-*Pinned repos below showcase a mix of coursework and applied projects — more on the way.*
+B.S. in Computer Science, St. Cloud State University
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/mohammad-khan8)
