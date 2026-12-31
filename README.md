@@ -4,7 +4,9 @@ I have a B.S. in Computer Science from St. Cloud State University (May 2026). I 
 
 ## Projects
 - [GhostByte](https://github.com/MohammadSameerKhan/ghostbyte-shorts-pipeline): writes, renders and uploads YouTube Shorts on a schedule (n8n, Gemini). Not running at the moment, but the Shorts it posted are [on the channel](https://www.youtube.com/@GhostByte-c5q/shorts).
-- Procurement assistant: works over email. I'm building it with two partners, and the code is private.
+- Quote Align: a buyer emails a request for quotation, the system sends it to suppliers, reads their quotes and emails back the top three (Python, FastAPI, PostgreSQL, Claude API). Private code.
+- Quote Desk: reads a buyer's request, drafts a quote from the supplier's inventory and sends it as a PDF after a manager approves (Python, FastAPI, PostgreSQL, Claude API). Deployed and tested with test inboxes. Private code.
+- CRM dashboard: a web app that tracks a team's clients, leads, projects and subscriptions. Private code.
 - [AI-Khan-Bot](https://github.com/MohammadSameerKhan/AI-Khan-Bot): turns TradingView signals into Binance.US orders (n8n). Not running at the moment.
 
 ## Experience
