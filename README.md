@@ -1,21 +1,57 @@
 # Hi, I'm Mohammad Sameer Khan
 
-I have a B.S. in Computer Science from St. Cloud State University (May 2026). I evaluated AI model outputs at Mercor in 2026, and I build automations with n8n and LLM APIs.
+I'm a computer science graduate of St. Cloud State University (B.S., May 2026). I build AI tools, automations and web apps, and I have evaluated AI model outputs on contract.
 
-## Projects
-- [GhostByte](https://github.com/MohammadSameerKhan/ghostbyte-shorts-pipeline): writes, renders and uploads YouTube Shorts on a schedule (n8n, Gemini). Not running at the moment, but the Shorts it posted are [on the channel](https://www.youtube.com/@GhostByte-c5q/shorts).
-- Quote Align: a buyer emails a request for quotation, the system sends it to suppliers, reads their quotes and emails back the top three (Python, FastAPI, PostgreSQL, Claude API). Private code.
-- Quote Desk: reads a buyer's request, drafts a quote from the supplier's inventory and sends it as a PDF after a manager approves (Python, FastAPI, PostgreSQL, Claude API). Deployed and tested with test inboxes. Private code.
-- CRM dashboard: a web app that tracks a team's clients, leads, projects and subscriptions. Private code.
-- [AI-Khan-Bot](https://github.com/MohammadSameerKhan/AI-Khan-Bot): turns TradingView signals into Binance.US orders (n8n). Not running at the moment.
+## AI and automation
+
+- **Quote Align:** a buyer emails a request for quotation, the system sends it to suppliers, reads their quotes and emails back the top three. Python, FastAPI, PostgreSQL, Claude API. [How it works](projects/quote-align)
+- **Quote Desk:** the supplier's side. It reads a buyer's request, drafts a quote from the supplier's inventory and sends it as a PDF after a manager approves. Python, FastAPI, PostgreSQL, Claude API. [How it works](projects/quote-desk)
+- **GhostByte:** writes, renders and uploads YouTube Shorts on a schedule. n8n, Gemini, FFmpeg. [Code](https://github.com/MohammadSameerKhan/ghostbyte-shorts-pipeline) · [Site code](https://github.com/MohammadSameerKhan/ghostbyte-site) · [Shorts it posted](https://www.youtube.com/@GhostByte-c5q/shorts). Not running at the moment.
+- **AI-Khan-Bot:** takes TradingView signals into an n8n workflow built for Binance.US orders. Not running at the moment. [Code](https://github.com/MohammadSameerKhan/AI-Khan-Bot)
+- **Claude Code mods:** small add-ons that show my remaining plan usage and pick a model for each prompt. TypeScript. Private code.
+
+## Web apps and sites
+
+- **CRM dashboard:** tracks a team's clients, leads, projects and subscriptions. Next.js, React, TypeScript. [How it works](projects/crm-dashboard)
+- **Company website:** a marketing site built with Next.js, TypeScript and Tailwind CSS. Private code.
+- **EchoSphere login:** Google sign-in with Express and Passport.js. [Code](https://github.com/MohammadSameerKhan/echosphere-login)
+
+## University work
+
+- **Machine learning (CSCI 440):** Minnesota house price prediction with regression and Random Forest, and credit risk classification with scikit-learn and Keras. Includes group work.
+- **Avatar:** made a small change to the desktop app of an open source brain-computer interface project run by the university's Cloud Computing Club. [My fork](https://github.com/MohammadSameerKhan/Avatar)
+- **University registration:** a Flask form that saves students to SQLite. [Code](https://github.com/MohammadSameerKhan/university-registration-system)
+- **C++:** [bank queue simulation](https://github.com/MohammadSameerKhan/bank-queue-simulation), [infix calculator](https://github.com/MohammadSameerKhan/infix-calculator), [fraction calculator](https://github.com/MohammadSameerKhan/fraction-calculator), [shopping cart](https://github.com/MohammadSameerKhan/shopping-cart-cpp)
 
 ## Experience
-- Generalist Expert, Mercor (Aug 2026 to Dec 2026)
-- AI Evaluation & Research Specialist, Handshake (Nov 2025 to May 2026)
-- Software Developer Intern, MaxwellStamp (Feb to May 2025): classification models and Flask APIs in Docker
+
+- **Generalist Expert (AI model evaluation), Mercor**, Aug 2026 to Dec 2026
+- **AI Evaluation & Research Specialist, Handshake**, Nov 2025 to May 2026
+- **Software Developer Intern, MaxwellStamp**, Feb to May 2025: built classification models with TensorFlow and served them through Flask APIs in Docker
+- **Product Flow Specialist, Best Buy**, Sep to Dec 2024: inventory processing, scripts for routine stock checks, point-of-sale support
+- **Front Desk Attendant, St. Cloud State University**, Sep 2022 to May 2023: help desk support and desktop installs
+
+## Education and leadership
+
+B.S. Computer Science, St. Cloud State University, May 2026. Dean's List, Fall 2022.
+
+- International Student Senator, Student Government, Aug 2024 to May 2025. Named Best Senator of the Year.
+- Election Committee Chair, Student Government, Jan to May 2025
+- Vice Chair, Students United, Dec 2023 to Jul 2024
+- President, Pakistan Student Association, May 2023 to May 2024
+- At-Large Senator, Student Government, May 2023 to May 2024
+
+## Certifications
+
+- Introduction to Agents, Mercor (Sep 2026)
+- Certificate of Academic Achievement, St. Cloud State University (Apr 2026)
+- AI Trainer certification (AI Evaluation & Research Specialist), micro1 (Mar 2026)
+- Model Validation 2, Expert, Handshake (Dec 2025)
 
 ## Tools
-Python, C++, JavaScript, Flask, TensorFlow, n8n, Docker
+
+Python, C++, JavaScript, TypeScript, FastAPI, Flask, Next.js, React, PostgreSQL, SQLite, TensorFlow, Keras, scikit-learn, Claude API, Gemini API, n8n, Docker, Git
 
 ## Contact
-[LinkedIn](https://www.linkedin.com/in/mohammad-khan8)
+
+[Portfolio](https://mohammadsameerkhan.github.io) · [LinkedIn](https://www.linkedin.com/in/mohammad-khan8)
