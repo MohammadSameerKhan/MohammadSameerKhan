@@ -4,15 +4,15 @@ I'm a computer science graduate of St. Cloud State University (B.S., May 2026). 
 
 ## AI and automation
 
-- **Quote Align:** a buyer emails a request for quotation, the system sends it to suppliers, reads their quotes and emails back the top three. Python, FastAPI, PostgreSQL, Claude API. [How it works](projects/quote-align)
-- **Quote Desk:** the supplier's side. It reads a buyer's request, drafts a quote from the supplier's inventory and sends it as a PDF after a manager approves. Python, FastAPI, PostgreSQL, Claude API. [How it works](projects/quote-desk)
+- **Quote Align:** a buyer emails a request for quotation, the system sends it to suppliers, reads their quotes and emails back the top three. Python, FastAPI, PostgreSQL, Claude API. [How it works](https://github.com/MohammadSameerKhan/quote-align)
+- **Quote Desk:** the supplier's side. It reads a buyer's request, drafts a quote from the supplier's inventory and sends it as a PDF after a manager approves. Python, FastAPI, PostgreSQL, Claude API. [How it works](https://github.com/MohammadSameerKhan/quote-desk)
 - **GhostByte:** writes, renders and uploads YouTube Shorts on a schedule. n8n, Gemini, FFmpeg. [Code](https://github.com/MohammadSameerKhan/ghostbyte-shorts-pipeline) · [Site code](https://github.com/MohammadSameerKhan/ghostbyte-site) · [Shorts it posted](https://www.youtube.com/@GhostByte-c5q/shorts). Not running at the moment.
 - **AI-Khan-Bot:** takes TradingView signals into an n8n workflow built for Binance.US orders. Not running at the moment. [Code](https://github.com/MohammadSameerKhan/AI-Khan-Bot)
 - **Claude Code mods:** small add-ons that show my remaining plan usage and pick a model for each prompt. TypeScript. Private code.
 
 ## Web apps and sites
 
-- **CRM dashboard:** tracks a team's clients, leads, projects and subscriptions. Next.js, React, TypeScript. [How it works](projects/crm-dashboard)
+- **CRM dashboard:** tracks a team's clients, leads, projects and subscriptions. Next.js, React, TypeScript. [How it works](https://github.com/MohammadSameerKhan/crm-dashboard)
 - **Company website:** a marketing site built with Next.js, TypeScript and Tailwind CSS. Private code.
 - **EchoSphere login:** Google sign-in with Express and Passport.js. [Code](https://github.com/MohammadSameerKhan/echosphere-login)
 
