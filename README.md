@@ -25,11 +25,11 @@ I'm a computer science graduate of St. Cloud State University (B.S., May 2026). 
 
 ## Experience
 
-- **Generalist Expert (AI model evaluation), Mercor**, Aug 2026 to Dec 2026
-- **AI Evaluation & Research Specialist, Handshake**, Nov 2025 to May 2026
-- **Software Developer Intern, MaxwellStamp**, Feb to May 2025: built classification models with TensorFlow and served them through Flask APIs in Docker
-- **Product Flow Specialist, Best Buy**, Sep to Dec 2024: inventory processing, scripts for routine stock checks, point-of-sale support
-- **Front Desk Attendant, St. Cloud State University**, Sep 2022 to May 2023: help desk support and desktop installs
+- **Generalist Expert, Mercor** (contract), Aug to Dec 2026: reviewed and rated AI outputs, and labeled data used to train and evaluate models
+- **AI Trainer, AI Evaluation & Research Specialist, Handshake AI Fellowship** (contract), Nov 2025 to May 2026: wrote prompts to test how accurately large language models reason
+- **Software Developer (internship), Maxwell Stamp Limited**, Feb to May 2025: built classification models with TensorFlow and served them through Flask APIs in Docker
+- **Product Flow Specialist, Best Buy**, Sep to Dec 2024: received truck shipments, scanned stock into inventory, handled returns and restocked the sales floor
+- **Front Desk Attendant, St. Cloud State University**, Sep 2022 to May 2023: worked a residence hall front desk and troubleshot computers and printers
 
 ## Education and leadership
 
